@@ -14,7 +14,6 @@ Use one frontend per product — the frontends are independent and should not be
 ![Next.js 16](https://img.shields.io/badge/Next.js-16-000000?logo=nextdotjs&logoColor=white)
 ![React 19](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
 [![MIT License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![GitHub Sponsors](https://img.shields.io/github/sponsors/luismpenholato?label=Sponsor&logo=githubsponsors&logoColor=white&color=ea4aaa)](https://github.com/sponsors/luismpenholato)
 
 [Quick start](#quick-start) · [Screenshots](#screenshots) · [Architecture](#architecture) · [Validation](#validation-commands) · [Security](docs/security-checklist.md) · [Roadmap](#roadmap)
 
@@ -322,7 +321,6 @@ Report vulnerabilities privately — **do not** open public issues. See [SECURIT
 ## Support
 
 - [Issues](https://github.com/luismpenholato/clean-stack/issues) for bugs and feature requests
-- Sponsors fund [Verdicspec](https://github.com/luismpenholato/verdicspec) and [Nebula Aura](https://github.com/luismpenholato/nebula-aura-theme); optional support via [GitHub Sponsors](https://github.com/sponsors/luismpenholato)
 
 ## License
 
